@@ -2,14 +2,78 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>AirBoxClustering</title>
+    <title>Taiwan AirBox Clustering</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Minimal styling -->
+    <style>
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        h1 {
+            margin-bottom: 1em;
+        }
+        .cluster-container {
+            display: flex;
+            gap: 2em;
+            margin-bottom: 1em;
+        }
+        .cluster {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .cluster img {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            margin-bottom: 0.5em;
+        }
+        a {
+            text-decoration: none;
+            background-color: #1E90FF;
+            color: white;
+            padding: 0.6em 1.2em;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        a:hover {
+            background-color: #104E8B;
+        }
+        p {
+            max-width: 600px;
+            text-align: center;
+            margin-top: 2em;
+            font-size: 0.95em;
+        }
+    </style>
 </head>
 <body>
-    <h1>Welcome to My Website</h1>
-    <ul>
-        <li><a href="taiwan_clusters_map.html">Page 1</a></li>
-        <li><a href="taiwan_clusters_mapHE.html">Page 2</a></li>
-        <li><a href="taiwan_clusters_mapKM.html">Page 3</a></li>
-    </ul>
+
+    <h1>Taiwan AirBox Clustering</h1>
+
+    <div class="cluster-container">
+        <div class="cluster">
+            <img src="img/transformer.png" alt="Transformer">
+            <a href="taiwan_clusters_map.html">Transformer Clusters</a>
+        </div>
+        <div class="cluster">
+            <img src="img/he.png" alt="Hierarchical">
+            <a href="taiwan_clusters_mapHE.html">Hierarchical Clustering</a>
+        </div>
+        <div class="cluster">
+            <img src="img/k-means.png" alt="K-means">
+            <a href="taiwan_clusters_mapKM.html">K-means Clustering</a>
+        </div>
+    </div>
+
+ 
 </body>
 </html>
